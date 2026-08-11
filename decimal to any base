@@ -1,0 +1,19 @@
+import java.util.*;
+public class Main{
+    public static void main(String[] args){
+        Scanner scn = new Scanner(System.in);
+        int n = scn.nextInt();
+        int b = scn.nextInt();
+        String ans ="";
+        while(n>0){
+           int t=n%b;
+           System.out.println(t);
+            if(t>=10){  //it run in case of hexadecimal
+                ans=ans+(char)(t-10+'A');
+            }
+            ans=ans+t;
+            n=n/b;
+        }
+        System.out.println(ans);
+    }
+}
